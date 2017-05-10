@@ -37,5 +37,5 @@ Earning from productivity improvement: 20% i * r *p = 20% * 10% * <span class=""
 
 **Readings**: [[Field trip May 6th 2017]]
 
-##Mekong Delta
+## Mekong Delta
 **Readings**: [[Field trip planning for Mekong Delta]]
