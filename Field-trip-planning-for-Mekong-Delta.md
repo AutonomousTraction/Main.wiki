@@ -1,11 +1,11 @@
 We will do at least 02 trips:
 * Trip 1 - Problem identification: visiting farmers, makers of tractors, makers of agricultural machineries to ask:
-**will autonomous tractors or autonomous machines be useful for farmers / be useful for the business of makers?
-**what are the problems they are facing? what factor contribute to productivity/product quality? can they be improved by autonomous machines?
+>* will autonomous tractors or autonomous machines be useful for farmers / be useful for the business of makers?
+>* what are the problems they are facing? what factor contribute to productivity/product quality? can they be improved by autonomous machines?
 * After trip 1, team will discuss the solutions for the identified problems.
 * Trip 2 - Solution confirmation: visiting farmers / makers again, present the solution to them, ask:
-** if they would try / buy these solution?
-** do they have any other suggestion? modification to proposed solution?
+>* if they would try / buy these solution?
+>* do they have any other suggestion? modification to proposed solution?
 
 # Trip 1 - Problem identification 
 
