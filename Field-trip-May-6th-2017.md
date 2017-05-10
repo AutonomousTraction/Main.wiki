@@ -1,14 +1,17 @@
-Date & time: from 9:00 - 19:00 May 6th 2017
+**Date & time**: from 9:00 - 19:00 May 6th 2017
 
-People: Trần Thế Trung
+**People**: Trần Thế Trung
 
-Summary: I visited 3 places related to making agriculture mechanical machinery + additional places.<span> </span>Next actions may be:
+**Summary**: I visited 3 places related to making agriculture mechanical machinery + additional places.
+
+Next actions may be:
 * investigate the need of farmers Red River Delta
 * investigate the need of farmers in North West, Central Highland, Mekong Delta
 * investigate automation for machine on water, [[Autonomous Waterbone Applications]].
+
 Some hypothesis at this time:
-* <span>To automate the tractors, we may need a lot more actuation motors than previously imagined -> need to carefully control the cost of Autonomous retrofit kit. </span>
-* Red River Delta farming is facing a shortage of young human resources, due to industrialization & urbanization -> automatic 2 wheel & 3 wheel machines (suitable for small fields in the Red River Delta) may be a solution<span class="">.</span>
+* To automate the tractors, we may need a lot more actuation motors than previously imagined -> need to carefully control the cost of Autonomous retrofit kit. 
+* Red River Delta farming is facing a shortage of young human resources, due to industrialization & urbanization -> automatic 2 wheel & 3 wheel machines (suitable for small fields in the Red River Delta) may be a solution.
 * Mekong Delta farming may need 4 wheel automated machines, for more efficiency large field operation
 
 # TAMAC 
