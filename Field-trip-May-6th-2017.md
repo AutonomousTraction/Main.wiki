@@ -15,7 +15,7 @@ Some hypothesis at this time:
 * Mekong Delta farming may need 4 wheel automated machines, for more efficiency large field operation
 
 # TAMAC 
-[[Main/images/FieldTrip20170506/20170506_094438.jpg]]
+[[https://github.com/AutonomousTraction/Main/images/FieldTrip20170506/20170506_094438.jpg|alt=TAMAC]]
 Address: 4, Chu Văn An, Yết Kiêu, Hà Đông, Hà Nội
 
 Time of visit: 9:45 - 10:30, May 6th 2017
