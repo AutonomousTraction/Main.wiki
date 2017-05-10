@@ -49,3 +49,7 @@ Discuss about feasibility & next **actions**.
 * Sài Gòn chế máy rất giỏi
 * Deep learning để tự học từ các cảm biến ra cách đi hợp lý nhất
 * Laser làm dây chăng để căn tọa độ
+
+## Readings
+
+* [[Team Meetings]]
