@@ -158,4 +158,5 @@ People met: a woman in the family of main worker ; the main worker was unexpecte
 Production output: 2 - 3 orders per 10 days
 
 # Readings 
-* More pictures in [https://drive.google.com/drive/folders/0B36QF6SKyZkkcnBjeGxPUlIyekU?usp=sharing Google Drive folder]
+* More pictures in https://github.com/AutonomousTraction/Main/tree/master/images/FieldTrip20170506
+* [[Requirement Analysis]]
