@@ -74,7 +74,7 @@ Automating: compared to design previously imagined, need to add '''very strong''
 >* Gear shifting control
 * 1 optional tooling control
 ## [[4 wheel tractor]] 
-[[File:20170506 095208.jpg|thumb|391x391px]]
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_095208.jpg|alt=4 wheel tractor]]
 Price: 266 M VND
 
 Weight: 1250 kg
@@ -106,7 +106,7 @@ May be a model of servicing for many small field at the same time could be consi
 4 wheel, many used Japanese units, also used for multi-purposes. Some tractors has cabin air-conditioned, working in most weather condition. May be many tractors working at the same time on '''big field''' could improve productivity, especially in countries where '''labor cost is high''', <span>'''small''' </span>'''favorable timing''' windows.
 
 # Showrooms of [[used Japanese machines]] 
-[[File:20170506 114227.jpg|thumb|220x220px]]
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_114227.jpg|alt=Used Japanese machines]]
 Times: 11:45 May 6th 2017
 
 Venue: <span>National Highway No. 5 </span>
@@ -118,7 +118,7 @@ Along National Highway No. 5 (Hanoi - Haiphong), there are many showrooms of use
 This confirm the information (from TAMAC showroom) that '''used Japanese units''' take up important market in Vietnam.
 
 # Hung Vang factory 
-[[File:20170506 123059.jpg|thumb|220x220px]]
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_123059.jpg|alt=Hung Vang factory]]
 Address: KCN Đại AN, Km46+500, QL5,P. Tứ Minh, TP. Hải Dương, Vietnam
 
 Website: http://hungvang.com
@@ -141,13 +141,12 @@ Discussion:
 * Advise 5: Consider making '''autonomous machine for water''' / lake / river / sea cultivation
 
 # Vũ Hải workshop 
-[[File:20170506 173033.jpg|thumb|220x220px]]
-[[File:20170506 173526.jpg|thumb|220x220px]]
-Address: Xóm 5, Kim Ngọc 1, xã Liên Giang, huyện Đông Hưng, Thái Bình, Vietnam.
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_173033.jpg|alt=Vũ Hải workshop]]
+**Address**: Xóm 5, Kim Ngọc 1, xã Liên Giang, huyện Đông Hưng, Thái Bình, Vietnam.
 
-<span class="">Time of visit:</span><span> 17:30-18:30</span>
+**Time of visit**: 17:30-18:30
 
-Type of place: Family Workshop (few workers, for dozen of years)
+**Type of place**: Family Workshop (few workers, for dozen of years)
 
 Main work:
 * engineering agricultural tooling attached to existing used Japanese / Chinese / Vietnamese 2 wheel & 3 wheel tractors
