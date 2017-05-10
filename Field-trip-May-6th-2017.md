@@ -25,7 +25,7 @@ Type of place: Showroom of machines ([[2 wheel tractor]], [[3 wheel tractor]], [
 Machines types: 3 types of machines on display
 
 ## [[2 wheel tractor]] 
-[[File:20170506 094527.jpg|thumb|220x220px]]
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_094527.jpg|alt=2 wheel tractor]]
 Price: less than 10 M VND
 
 Weight: 70 kg
@@ -48,7 +48,7 @@ Automating: compared to design previously imagined, need to add:
 * 1 optional tooling control
 
 ## [[3 wheel tractor]] 
-[[File:20170506 094534.jpg|thumb|391x391px]]
+[[https://github.com/AutonomousTraction/Main/blob/master/images/FieldTrip20170506/20170506_094534.jpg|alt=3 wheel tractor]]
 Price: 5M-20 M VND
 
 Weight: 250 kg
