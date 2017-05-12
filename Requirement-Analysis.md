@@ -42,4 +42,4 @@ Earning from productivity improvement: 20% i * r *p = 20% * 10% * <span class=""
 
 ## Readings
 
-* http://www.molafarm.com
+* [[Random notes]]
