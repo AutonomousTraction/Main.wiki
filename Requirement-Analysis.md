@@ -50,15 +50,15 @@ Canh tác chủ yếu theo hộ gia đình
 3. Diện tích canh tác của mỗi đơn vị trung bình chừng bao nhiêu ha?
 1 hecta/hộ (đối với Ngô)
 3. Năng suất trung bình?
-3,6 tấn/hecta và đang có xu hướng giảm dần (đối với Ngô)
+3,6 tấn/hecta và đang có xu hướng giảm dần (đối với Ngô). Hiện tại năng suất ngô đang giảm vì đất dần bị thoái hóa.
 4. Các yếu tố ảnh hưởng đến năng suất?
-Giống, kỹ thuật, địa hình canh tác (đối với Ngô: chủ yếu trên đất đồi, dốc)
+Giống, kỹ thuật, địa hình canh tác (đối với Ngô: chủ yếu trên đất đồi, dốc) Kỹ thuật chủ yếu liên quan đến việc làm đất, phân bón, phòng trừ sâu bệnh. Nếu làm tốt các khâu này thì năng suất sẽ cao hơn.
 5. Liệu máy kéo tự lái/máy móc nông nghiệp tự vận hành sử dụng ít nhân công có giúp tăng năng suất không? Nếu có thì có đáng kể không?
 Không giúp tăng năng suất mà chỉ giúp giảm chi phí công lao động
 6. Nếu tăng năng suất không đáng kể thì có tăng chất lượng sản phẩm không?
 Không
 7. Hiện nay bà con đang dùng các loại máy móc nông lâm nghiệp gì (ví dụ cụ thể cho ngô chẳng hạn)?
-Rất ít, chủ yếu dùng máy móc trong lĩnh vực trồng lúa nước như các vùng miền xuôi: máy cày bừa, làm đất, tuốt lúa... nhưng chủ yếu là các máy mini
+Rất ít, chủ yếu dùng máy móc trong lĩnh vực trồng lúa nước như các vùng miền xuôi: máy cày bừa, làm đất, tuốt lúa... nhưng chủ yếu là các máy mini. Việc sử dụng máy móc cho canh tác trên đất đồi và đất dốc tương đối phức tạp, giá thành máy móc cao, việc gieo trồng lại được thực hiện bởi các hộ dân nhỏ lẻ, nguồn lực tại chính thấp nên máy móc không được vào sử dụng nhiều. 
 8. Số máy cần sử dụng (ví dụ mỗi ha ngô cần bao nhiêu máy kéo)?  
 Chưa có con số thống kê
 
