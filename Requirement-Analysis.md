@@ -47,7 +47,7 @@ Hỏi đáp với Chi cục Trưởng Chi cục Trồng trọt và Bảo vệ Th
 Xét về diện tích gieo trồng thì nhiều nhất là: Ngô, Sắn, sau đó là lúa nước, cây ăn quả, cà phê, mía.. 
 2. Đơn vị nào đang chiếm ưu thế trong các hoạt động canh tác này?  
 Canh tác chủ yếu theo hộ gia đình
-3. Diện tích canh tác của mỗi đơn vị trung bình chừng bao nhiêu ha?
+3. Diện tích canh tác của mỗi đơn vị trung bình chừng bao nhiêu ha?  
 1 hecta/hộ (đối với Ngô)
 3. Năng suất trung bình?  
 3,6 tấn/hecta và đang có xu hướng giảm dần (đối với Ngô). Hiện tại năng suất ngô đang giảm vì đất dần bị thoái hóa.
