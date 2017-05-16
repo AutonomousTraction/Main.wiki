@@ -40,6 +40,28 @@ Earning from productivity improvement: 20% i * r *p = 20% * 10% * <span class=""
 ## Mekong Delta
 **Readings**: [[Field trip planning for Mekong Delta]]
 
+## North Western
+
+Hỏi đáp với Chi cục Trưởng Chi cục Trồng trọt và Bảo vệ Thực vật tỉnh Sơn La: 
+1. Sản phẩm canh tác nông nghiệp chủ đạo là loại nào?
+Xét về diện tích gieo trồng thì nhiều nhất là: Ngô, Sắn, sau đó là lúa nước, cây ăn quả, cà phê, mía.. 
+2. Đơn vị nào đang chiếm ưu thế trong các hoạt động canh tác này?
+Canh tác chủ yếu theo hộ gia đình
+3. Diện tích canh tác của mỗi đơn vị trung bình chừng bao nhiêu ha?
+1 hecta/hộ (đối với Ngô)
+3. Năng suất trung bình?
+3,6 tấn/hecta và đang có xu hướng giảm dần (đối với Ngô)
+4. Các yếu tố ảnh hưởng đến năng suất?
+Giống, kỹ thuật, địa hình canh tác (đối với Ngô: chủ yếu trên đất đồi, dốc)
+5. Liệu máy kéo tự lái/máy móc nông nghiệp tự vận hành sử dụng ít nhân công có giúp tăng năng suất không? Nếu có thì có đáng kể không?
+Không giúp tăng năng suất mà chỉ giúp giảm chi phí công lao động
+6. Nếu tăng năng suất không đáng kể thì có tăng chất lượng sản phẩm không?
+Không
+7. Hiện nay bà con đang dùng các loại máy móc nông lâm nghiệp gì (ví dụ cụ thể cho ngô chẳng hạn)?
+Rất ít, chủ yếu dùng máy móc trong lĩnh vực trồng lúa nước như các vùng miền xuôi: máy cày bừa, làm đất, tuốt lúa... nhưng chủ yếu là các máy mini
+8. Số máy cần sử dụng (ví dụ mỗi ha ngô cần bao nhiêu máy kéo)?  
+Chưa có con số thống kê
+
 ## Readings
 
 * [[Random notes]]
